@@ -1,0 +1,38 @@
+# Visual Studio Code — https://code.visualstudio.com
+# Uses the stable "download redirect" endpoints, so the version is "stable".
+# Windows uses the user (no-admin) Inno Setup installer.
+schemaVersion: 1
+id: vscode
+name: Visual Studio Code
+vendor: Microsoft
+description: Lightweight but powerful source code editor with built-in Git and debugging.
+homepage: https://code.visualstudio.com
+license: MIT
+categories: [development, editors]
+tags: [editor, ide]
+platforms:
+  windows:
+    x64:
+      version: "stable"
+      url: https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-user
+      format: exe
+      silentArgs: /VERYSILENT /MERGETASKS=!runcode
+    arm64:
+      version: "stable"
+      url: https://code.visualstudio.com/sha/download?build=stable&os=win32-arm64-user
+      format: exe
+      silentArgs: /VERYSILENT /MERGETASKS=!runcode
+  macos:
+    universal:
+      version: "stable"
+      url: https://code.visualstudio.com/sha/download?build=stable&os=darwin-universal
+      format: dmg
+  linux:
+    x64:
+      version: "stable"
+      url: https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64
+      format: deb
+    arm64:
+      version: "stable"
+      url: https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-arm64
+      format: deb

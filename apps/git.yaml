@@ -1,0 +1,29 @@
+# Git — https://git-scm.com
+# Windows: Inno Setup installer ("/VERYSILENT").
+# macOS: Homebrew formula. Linux: Debian package from the git-core PPA.
+schemaVersion: 1
+id: git
+name: Git
+vendor: Git Project
+description: Distributed version control system — the tool behind GitHub.
+homepage: https://git-scm.com
+license: GPL-2.0-only
+categories: [development, tools]
+tags: [vcs, version-control]
+platforms:
+  windows:
+    x64:
+      version: "2.51.0"
+      url: https://github.com/git-scm/git/releases/download/v2.51.0.windows.1/Git-2.51.0-64-bit.exe
+      format: exe
+      silentArgs: /VERYSILENT /NORESTART /NOCANCEL /SP-
+  macos:
+    universal:
+      version: "latest"
+      format: brew
+      packageId: git
+  linux:
+    x64:
+      version: "2.51.0"
+      url: https://launchpad.net/~git-core/+archive/ubuntu/ppa/+files/git_2.51.0-0ppa1~ubuntu24.04.1_amd64.deb
+      format: deb

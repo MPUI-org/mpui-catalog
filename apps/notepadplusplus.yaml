@@ -1,0 +1,23 @@
+# Notepad++ — https://notepad-plus-plus.org
+# NSIS installer, silent with "/S". Windows only.
+schemaVersion: 1
+id: notepadplusplus
+name: Notepad++
+vendor: Don Ho
+description: Free source code editor and Notepad replacement that supports many languages.
+homepage: https://notepad-plus-plus.org
+license: GPL-3.0-or-later
+categories: [development, editors]
+tags: [editor, text]
+platforms:
+  windows:
+    x64:
+      version: "8.7.5"
+      url: https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.7.5/npp.8.7.5.Installer.x64.exe
+      format: exe
+      silentArgs: /S
+    arm64:
+      version: "8.7.5"
+      url: https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.7.5/npp.8.7.5.Installer.arm64.exe
+      format: exe
+      silentArgs: /S

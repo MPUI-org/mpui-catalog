@@ -1,0 +1,23 @@
+# 7-Zip — https://www.7-zip.org
+# Silent install: NSIS "/S".
+schemaVersion: 1
+id: 7zip
+name: 7-Zip
+vendor: Igor Pavlov
+description: Free and open-source file archiver with a very high compression ratio.
+homepage: https://www.7-zip.org
+license: LGPL-2.1-or-later
+categories: [utilities, archiving]
+tags: [compression, zip, archive]
+platforms:
+  windows:
+    x64:
+      version: "25.01"
+      url: https://www.7-zip.org/a/7z2501-x64.exe
+      format: exe
+      silentArgs: /S
+    arm64:
+      version: "25.01"
+      url: https://www.7-zip.org/a/7z2501-arm64.exe
+      format: exe
+      silentArgs: /S

@@ -1,0 +1,15 @@
+{
+  "name": "mpui-catalog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MPUI application catalog: manifests describing installable apps for Windows, macOS and Linux",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "check-urls": "node scripts/validate.mjs --check-urls"
+  },
+  "devDependencies": {
+    "yaml": "^2.9.1"
+  }
+}

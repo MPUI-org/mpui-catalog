@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "apps": [
+    {
+      "id": "7zip",
+      "name": "7-Zip",
+      "vendor": "Igor Pavlov",
+      "description": "Free and open-source file archiver with a very high compression ratio.",
+      "categories": ["utilities", "archiving"],
+      "tags": ["compression", "zip", "archive"],
+      "platforms": ["windows"],
+      "versions": { "windows": "25.01" },
+      "manifest": "apps/7zip.yaml"
+    },
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "vendor": "Mozilla",
+      "description": "Fast, private and open-source web browser from Mozilla.",
+      "categories": ["internet", "browsers"],
+      "tags": ["browser", "web"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "latest", "macos": "latest", "linux": "latest" },
+      "manifest": "apps/firefox.yaml"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "vendor": "Git Project",
+      "description": "Distributed version control system — the tool behind GitHub.",
+      "categories": ["development", "tools"],
+      "tags": ["vcs", "version-control"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "2.51.0", "macos": "latest", "linux": "2.51.0" },
+      "manifest": "apps/git.yaml"
+    },
+    {
+      "id": "notepadplusplus",
+      "name": "Notepad++",
+      "vendor": "Don Ho",
+      "description": "Free source code editor and Notepad replacement that supports many languages.",
+      "categories": ["development", "editors"],
+      "tags": ["editor", "text"],
+      "platforms": ["windows"],
+      "versions": { "windows": "8.7.5" },
+      "manifest": "apps/notepadplusplus.yaml"
+    },
+    {
+      "id": "vlc",
+      "name": "VLC media player",
+      "vendor": "VideoLAN",
+      "description": "Free cross-platform multimedia player that plays most media files and streams.",
+      "categories": ["multimedia", "players"],
+      "tags": ["video", "audio", "player"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "3.0.21", "macos": "3.0.21", "linux": "latest" },
+      "manifest": "apps/vlc.yaml"
+    },
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "vendor": "Microsoft",
+      "description": "Lightweight but powerful source code editor with built-in Git and debugging.",
+      "categories": ["development", "editors"],
+      "tags": ["editor", "ide"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "stable", "macos": "stable", "linux": "stable" },
+      "manifest": "apps/vscode.yaml"
+    }
+  ]
+}

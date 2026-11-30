@@ -1,0 +1,38 @@
+# Firefox — https://www.mozilla.org/firefox
+# Uses Mozilla's stable "latest" download endpoints, so the version is "latest".
+# Linux uses the Flathub package (the official tarball has no silent installer).
+schemaVersion: 1
+id: firefox
+name: Firefox
+vendor: Mozilla
+description: Fast, private and open-source web browser from Mozilla.
+homepage: https://www.mozilla.org/firefox
+license: MPL-2.0
+categories: [internet, browsers]
+tags: [browser, web]
+platforms:
+  windows:
+    x64:
+      version: "latest"
+      url: https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=en-US
+      format: exe
+      silentArgs: /S
+    arm64:
+      version: "latest"
+      url: https://download.mozilla.org/?product=firefox-latest-ssl&os=win64-aarch64&lang=en-US
+      format: exe
+      silentArgs: /S
+  macos:
+    universal:
+      version: "latest"
+      url: https://download.mozilla.org/?product=firefox-latest-ssl&os=osx&lang=en-US
+      format: dmg
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: org.mozilla.firefox
+    arm64:
+      version: "latest"
+      format: flatpak
+      packageId: org.mozilla.firefox

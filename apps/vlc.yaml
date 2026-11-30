@@ -1,0 +1,38 @@
+# VLC media player — https://www.videolan.org
+# Windows/macOS: official VideoLAN builds. Linux: Flathub package.
+schemaVersion: 1
+id: vlc
+name: VLC media player
+vendor: VideoLAN
+description: Free cross-platform multimedia player that plays most media files and streams.
+homepage: https://www.videolan.org
+license: GPL-2.0-or-later
+categories: [multimedia, players]
+tags: [video, audio, player]
+platforms:
+  windows:
+    x64:
+      version: "3.0.21"
+      url: https://get.videolan.org/vlc/3.0.21/win64/vlc-3.0.21-win64.exe
+      format: exe
+      silentArgs: /S
+    arm64:
+      version: "3.0.21"
+      url: https://get.videolan.org/vlc/3.0.21/win64/vlc-3.0.21-win64.exe
+      format: exe
+      silentArgs: /S
+      notes: VideoLAN ships no native Windows ARM build; the x64 build runs under emulation.
+  macos:
+    universal:
+      version: "3.0.21"
+      url: https://get.videolan.org/vlc/3.0.21/macosx/vlc-3.0.21-universal.dmg
+      format: dmg
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: org.videolan.VLC
+    arm64:
+      version: "latest"
+      format: flatpak
+      packageId: org.videolan.VLC
