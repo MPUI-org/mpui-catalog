@@ -14,6 +14,28 @@
       "manifest": "apps/7zip.yaml"
     },
     {
+      "id": "brave",
+      "name": "Brave",
+      "vendor": "Brave Software",
+      "description": "Fast, private browser that blocks ads and trackers by default.",
+      "categories": ["internet", "browsers"],
+      "tags": ["browser", "privacy", "chromium"],
+      "platforms": ["windows", "macos"],
+      "versions": { "windows": "latest", "macos": "latest" },
+      "manifest": "apps/brave.yaml"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "vendor": "Discord Inc.",
+      "description": "Voice, video and text chat app for communities and friends.",
+      "categories": ["internet", "communication"],
+      "tags": ["chat", "voice", "gaming"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "latest", "macos": "latest", "linux": "latest" },
+      "manifest": "apps/discord.yaml"
+    },
+    {
       "id": "firefox",
       "name": "Firefox",
       "vendor": "Mozilla",
@@ -36,6 +58,83 @@
       "manifest": "apps/git.yaml"
     },
     {
+      "id": "github-desktop",
+      "name": "GitHub Desktop",
+      "vendor": "GitHub",
+      "description": "Desktop client that makes Git and GitHub workflows visual and simple.",
+      "categories": ["development", "tools"],
+      "tags": ["git", "github"],
+      "platforms": ["windows", "macos"],
+      "versions": { "windows": "latest", "macos": "latest" },
+      "manifest": "apps/github-desktop.yaml"
+    },
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "vendor": "GIMP Development Team",
+      "description": "Free and open-source image editor for photo retouching and composition.",
+      "categories": ["graphics", "design"],
+      "tags": ["image", "photo", "editor"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "latest", "macos": "latest", "linux": "latest" },
+      "manifest": "apps/gimp.yaml"
+    },
+    {
+      "id": "google-chrome",
+      "name": "Google Chrome",
+      "vendor": "Google",
+      "description": "Fast, widely supported web browser built on the open-source Chromium project.",
+      "categories": ["internet", "browsers"],
+      "tags": ["browser", "chromium"],
+      "platforms": ["windows", "macos"],
+      "versions": { "windows": "latest", "macos": "latest" },
+      "manifest": "apps/google-chrome.yaml"
+    },
+    {
+      "id": "handbrake",
+      "name": "HandBrake",
+      "vendor": "HandBrake Team",
+      "description": "Open-source video transcoder for converting nearly any format.",
+      "categories": ["multimedia", "video"],
+      "tags": ["transcode", "video", "converter"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "1.9.0", "macos": "1.9.0", "linux": "latest" },
+      "manifest": "apps/handbrake.yaml"
+    },
+    {
+      "id": "keepassxc",
+      "name": "KeePassXC",
+      "vendor": "KeePassXC Team",
+      "description": "Free offline password manager — secure, open-source, cross-platform.",
+      "categories": ["security", "productivity"],
+      "tags": ["passwords", "privacy"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "2.7.9", "macos": "2.7.9", "linux": "latest" },
+      "manifest": "apps/keepassxc.yaml"
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "vendor": "KDE",
+      "description": "Free painting program for concept art, texture painting and illustrations.",
+      "categories": ["graphics", "design"],
+      "tags": ["painting", "illustration", "digital-art"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "5.2.6", "macos": "5.2.6", "linux": "latest" },
+      "manifest": "apps/krita.yaml"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "vendor": "OpenJS Foundation",
+      "description": "JavaScript runtime built on Chrome's V8 engine — the platform for modern tooling.",
+      "categories": ["development", "runtimes"],
+      "tags": ["javascript", "node", "runtime"],
+      "platforms": ["windows", "macos"],
+      "versions": { "windows": "24.22.1", "macos": "24.22.1" },
+      "manifest": "apps/nodejs.yaml"
+    },
+    {
       "id": "notepadplusplus",
       "name": "Notepad++",
       "vendor": "Don Ho",
@@ -45,6 +144,83 @@
       "platforms": ["windows"],
       "versions": { "windows": "8.7.5" },
       "manifest": "apps/notepadplusplus.yaml"
+    },
+    {
+      "id": "obs-studio",
+      "name": "OBS Studio",
+      "vendor": "OBS Project",
+      "description": "Free and open-source software for video recording and live streaming.",
+      "categories": ["multimedia", "video"],
+      "tags": ["streaming", "recording", "broadcast"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "latest", "macos": "latest", "linux": "latest" },
+      "manifest": "apps/obs-studio.yaml"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "vendor": "Python Software Foundation",
+      "description": "Versatile programming language for scripting, web, data and automation.",
+      "categories": ["development", "runtimes"],
+      "tags": ["python", "programming", "scripting"],
+      "platforms": ["windows", "macos"],
+      "versions": { "windows": "3.13.1", "macos": "3.13.1" },
+      "manifest": "apps/python.yaml"
+    },
+    {
+      "id": "qbittorrent",
+      "name": "qBittorrent",
+      "vendor": "qBittorrent Project",
+      "description": "Free and open-source BitTorrent client with no ads or toolbars.",
+      "categories": ["internet", "networking"],
+      "tags": ["bittorrent", "downloads", "p2p"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "5.0.3", "macos": "latest", "linux": "latest" },
+      "manifest": "apps/qbittorrent.yaml"
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "vendor": "Valve Corporation",
+      "description": "Popular gaming platform for buying, downloading and playing PC games.",
+      "categories": ["gaming"],
+      "tags": ["games", "store", "valve"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "latest", "macos": "latest", "linux": "latest" },
+      "manifest": "apps/steam.yaml"
+    },
+    {
+      "id": "sumatrapdf",
+      "name": "SumatraPDF",
+      "vendor": "Krzysztof Kowalczyk",
+      "description": "Small, fast PDF, eBook and comic reader for Windows.",
+      "categories": ["utilities", "productivity"],
+      "tags": ["pdf", "reader", "ebooks"],
+      "platforms": ["windows"],
+      "versions": { "windows": "3.5.2" },
+      "manifest": "apps/sumatrapdf.yaml"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram Desktop",
+      "vendor": "Telegram FZ-LLC",
+      "description": "Fast, secure messaging and calls with unlimited cloud storage.",
+      "categories": ["internet", "communication"],
+      "tags": ["messaging", "chat", "privacy"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "5.10.2", "macos": "5.10.2", "linux": "latest" },
+      "manifest": "apps/telegram.yaml"
+    },
+    {
+      "id": "thunderbird",
+      "name": "Thunderbird",
+      "vendor": "Mozilla",
+      "description": "Free email, calendar and chat client from Mozilla.",
+      "categories": ["internet", "productivity"],
+      "tags": ["email", "calendar", "mail"],
+      "platforms": ["windows", "macos", "linux"],
+      "versions": { "windows": "latest", "macos": "latest", "linux": "latest" },
+      "manifest": "apps/thunderbird.yaml"
     },
     {
       "id": "vlc",
@@ -67,6 +243,17 @@
       "platforms": ["windows", "macos", "linux"],
       "versions": { "windows": "stable", "macos": "stable", "linux": "stable" },
       "manifest": "apps/vscode.yaml"
+    },
+    {
+      "id": "winmerge",
+      "name": "WinMerge",
+      "vendor": "WinMerge Project",
+      "description": "Free visual file and folder comparison and merging tool for Windows.",
+      "categories": ["development", "utilities"],
+      "tags": ["diff", "compare", "merge"],
+      "platforms": ["windows"],
+      "versions": { "windows": "2.16.46" },
+      "manifest": "apps/winmerge.yaml"
     }
   ]
 }

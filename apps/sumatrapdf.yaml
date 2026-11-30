@@ -1,0 +1,18 @@
+# SumatraPDF — https://www.sumatrapdfreader.org
+# Official installer, NSIS silent /S. Windows only.
+schemaVersion: 1
+id: sumatrapdf
+name: SumatraPDF
+vendor: Krzysztof Kowalczyk
+description: Small, fast PDF, eBook and comic reader for Windows.
+homepage: https://www.sumatrapdfreader.org
+license: GPL-3.0-only
+categories: [utilities, productivity]
+tags: [pdf, reader, ebooks]
+platforms:
+  windows:
+    x64:
+      version: "3.5.2"
+      url: https://www.sumatrapdfreader.org/dl/rel/3.5.2/SumatraPDF-3.5.2-install.exe
+      format: exe
+      silentArgs: /S

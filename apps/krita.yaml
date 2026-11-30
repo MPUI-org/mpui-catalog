@@ -1,0 +1,36 @@
+# Krita — https://krita.org
+# KDE download archive; NSIS installer (silent /S). Linux uses Flathub.
+schemaVersion: 1
+id: krita
+name: Krita
+vendor: KDE
+description: Free painting program for concept art, texture painting and illustrations.
+homepage: https://krita.org
+license: GPL-3.0-or-later
+categories: [graphics, design]
+tags: [painting, illustration, digital-art]
+platforms:
+  windows:
+    x64:
+      version: "5.2.6"
+      url: https://download.kde.org/stable/krita/5.2.6/krita-x64-5.2.6-setup.exe
+      format: exe
+      silentArgs: /S
+  macos:
+    x64:
+      version: "5.2.6"
+      url: https://download.kde.org/stable/krita/5.2.6/krita-5.2.6-x86_64.dmg
+      format: dmg
+    arm64:
+      version: "5.2.6"
+      url: https://download.kde.org/stable/krita/5.2.6/krita-5.2.6-arm64.dmg
+      format: dmg
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: org.kde.krita
+    arm64:
+      version: "latest"
+      format: flatpak
+      packageId: org.kde.krita

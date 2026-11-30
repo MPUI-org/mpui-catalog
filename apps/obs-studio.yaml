@@ -1,0 +1,31 @@
+# OBS Studio — https://obsproject.com
+# Package-manager installs across platforms (upstream file naming varies).
+schemaVersion: 1
+id: obs-studio
+name: OBS Studio
+vendor: OBS Project
+description: Free and open-source software for video recording and live streaming.
+homepage: https://obsproject.com
+license: GPL-2.0-or-later
+categories: [multimedia, video]
+tags: [streaming, recording, broadcast]
+platforms:
+  windows:
+    x64:
+      version: "latest"
+      format: winget
+      packageId: OBSProject.OBSStudio
+  macos:
+    universal:
+      version: "latest"
+      format: brew
+      packageId: obs
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: com.obsproject.Studio
+    arm64:
+      version: "latest"
+      format: flatpak
+      packageId: com.obsproject.Studio

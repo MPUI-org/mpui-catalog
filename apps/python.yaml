@@ -1,0 +1,29 @@
+# Python — https://www.python.org
+# Official installers; silent with /quiet and options. Linux users should use
+# their distro packages or pyenv, so no Linux artifact here.
+schemaVersion: 1
+id: python
+name: Python
+vendor: Python Software Foundation
+description: Versatile programming language for scripting, web, data and automation.
+homepage: https://www.python.org
+license: PSF-2.0
+categories: [development, runtimes]
+tags: [python, programming, scripting]
+platforms:
+  windows:
+    x64:
+      version: "3.13.1"
+      url: https://www.python.org/ftp/python/3.13.1/python-3.13.1-amd64.exe
+      format: exe
+      silentArgs: /quiet InstallAllUsers=1 PrependPath=1 Include_test=0
+    arm64:
+      version: "3.13.1"
+      url: https://www.python.org/ftp/python/3.13.1/python-3.13.1-arm64.exe
+      format: exe
+      silentArgs: /quiet InstallAllUsers=1 PrependPath=1 Include_test=0
+  macos:
+    universal:
+      version: "3.13.1"
+      url: https://www.python.org/ftp/python/3.13.1/python-3.13.1-macos11.pkg
+      format: pkg

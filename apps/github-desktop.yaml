@@ -1,0 +1,23 @@
+# GitHub Desktop — https://desktop.github.com
+# Rolling deployment endpoints; Squirrel installer (silent with --silent).
+schemaVersion: 1
+id: github-desktop
+name: GitHub Desktop
+vendor: GitHub
+description: Desktop client that makes Git and GitHub workflows visual and simple.
+homepage: https://desktop.github.com
+license: MIT
+categories: [development, tools]
+tags: [git, github]
+platforms:
+  windows:
+    x64:
+      version: "latest"
+      url: https://central.github.com/deployments/desktop/desktop/latest/win32
+      format: exe
+      silentArgs: --silent
+  macos:
+    universal:
+      version: "latest"
+      url: https://central.github.com/deployments/desktop/desktop/latest/darwin
+      format: dmg

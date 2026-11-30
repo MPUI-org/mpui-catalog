@@ -1,0 +1,27 @@
+# Node.js — https://nodejs.org
+# Official MSI/pkg installers (silent). Linux installs are best done via a
+# version manager (nvm), so no Linux artifact here.
+schemaVersion: 1
+id: nodejs
+name: Node.js
+vendor: OpenJS Foundation
+description: JavaScript runtime built on Chrome's V8 engine — the platform for modern tooling.
+homepage: https://nodejs.org
+license: MIT
+categories: [development, runtimes]
+tags: [javascript, node, runtime]
+platforms:
+  windows:
+    x64:
+      version: "24.22.1"
+      url: https://nodejs.org/dist/v24.22.1/node-v24.22.1-x64.msi
+      format: msi
+    arm64:
+      version: "24.22.1"
+      url: https://nodejs.org/dist/v24.22.1/node-v24.22.1-arm64.msi
+      format: msi
+  macos:
+    universal:
+      version: "24.22.1"
+      url: https://nodejs.org/dist/v24.22.1/node-v24.22.1.pkg
+      format: pkg

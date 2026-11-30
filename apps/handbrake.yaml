@@ -1,0 +1,36 @@
+# HandBrake — https://handbrake.fr
+# GitHub releases; NSIS installer (silent /S). Linux uses the Flathub package.
+schemaVersion: 1
+id: handbrake
+name: HandBrake
+vendor: HandBrake Team
+description: Open-source video transcoder for converting nearly any format.
+homepage: https://handbrake.fr
+license: GPL-2.0-only
+categories: [multimedia, video]
+tags: [transcode, video, converter]
+platforms:
+  windows:
+    x64:
+      version: "1.9.0"
+      url: https://github.com/HandBrake/HandBrake/releases/download/1.9.0/HandBrake-1.9.0-x86_64-Win_GUI.exe
+      format: exe
+      silentArgs: /S
+  macos:
+    x64:
+      version: "1.9.0"
+      url: https://github.com/HandBrake/HandBrake/releases/download/1.9.0/HandBrake-1.9.0.dmg
+      format: dmg
+    arm64:
+      version: "1.9.0"
+      url: https://github.com/HandBrake/HandBrake/releases/download/1.9.0/HandBrake-1.9.0.aarch64.dmg
+      format: dmg
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: fr.handbrake.ghb
+    arm64:
+      version: "latest"
+      format: flatpak
+      packageId: fr.handbrake.ghb

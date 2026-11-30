@@ -1,0 +1,32 @@
+# Telegram Desktop — https://desktop.telegram.org
+# GitHub releases; NSIS installer (silent /S). Linux uses Flathub.
+schemaVersion: 1
+id: telegram
+name: Telegram Desktop
+vendor: Telegram FZ-LLC
+description: Fast, secure messaging and calls with unlimited cloud storage.
+homepage: https://desktop.telegram.org
+license: GPL-3.0-only
+categories: [internet, communication]
+tags: [messaging, chat, privacy]
+platforms:
+  windows:
+    x64:
+      version: "5.10.2"
+      url: https://github.com/telegramdesktop/tdesktop/releases/download/v5.10.2/tsetup-x64.5.10.2.exe
+      format: exe
+      silentArgs: /S
+  macos:
+    universal:
+      version: "5.10.2"
+      url: https://github.com/telegramdesktop/tdesktop/releases/download/v5.10.2/tmacos.5.10.2.dmg
+      format: dmg
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: org.telegram.desktop
+    arm64:
+      version: "latest"
+      format: flatpak
+      packageId: org.telegram.desktop

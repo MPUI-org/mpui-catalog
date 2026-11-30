@@ -1,0 +1,28 @@
+# Brave Browser — https://brave.com
+# Rolling "latest" endpoints; Chromium installer, silent with --silent --install.
+schemaVersion: 1
+id: brave
+name: Brave
+vendor: Brave Software
+description: Fast, private browser that blocks ads and trackers by default.
+homepage: https://brave.com
+license: MPL-2.0
+categories: [internet, browsers]
+tags: [browser, privacy, chromium]
+platforms:
+  windows:
+    x64:
+      version: "latest"
+      url: https://laptop-updates.brave.com/latest/winx64
+      format: exe
+      silentArgs: --silent --install
+    arm64:
+      version: "latest"
+      url: https://laptop-updates.brave.com/latest/winarm64
+      format: exe
+      silentArgs: --silent --install
+  macos:
+    universal:
+      version: "latest"
+      url: https://laptop-updates.brave.com/latest/osx
+      format: dmg

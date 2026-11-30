@@ -1,0 +1,32 @@
+# Discord — https://discord.com
+# Squirrel installer (silent with --silent). Linux uses the Flathub package.
+schemaVersion: 1
+id: discord
+name: Discord
+vendor: Discord Inc.
+description: Voice, video and text chat app for communities and friends.
+homepage: https://discord.com
+license: Proprietary (freeware)
+categories: [internet, communication]
+tags: [chat, voice, gaming]
+platforms:
+  windows:
+    x64:
+      version: "latest"
+      url: https://discord.com/api/downloads/direct-install?platform=win
+      format: exe
+      silentArgs: --silent
+  macos:
+    universal:
+      version: "latest"
+      url: https://discord.com/api/downloads/direct-install?platform=osx
+      format: dmg
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: com.discordapp.Discord
+    arm64:
+      version: "latest"
+      format: flatpak
+      packageId: com.discordapp.Discord

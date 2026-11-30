@@ -1,0 +1,40 @@
+# KeePassXC — https://keepassxc.org
+# GitHub releases; MSI (installed silently via msiexec). Linux uses Flathub.
+schemaVersion: 1
+id: keepassxc
+name: KeePassXC
+vendor: KeePassXC Team
+description: Free offline password manager — secure, open-source, cross-platform.
+homepage: https://keepassxc.org
+license: GPL-2.0-or-later
+categories: [security, productivity]
+tags: [passwords, privacy]
+platforms:
+  windows:
+    x64:
+      version: "2.7.9"
+      url: https://github.com/keepassxreboot/keepassxc/releases/download/2.7.9/KeePassXC-2.7.9-Win64-MSI.msi
+      format: msi
+    arm64:
+      version: "2.7.9"
+      url: https://github.com/keepassxreboot/keepassxc/releases/download/2.7.9/KeePassXC-2.7.9-Win64-MSI.msi
+      format: msi
+      notes: Upstream ships no native Windows ARM build; the x64 MSI runs under emulation.
+  macos:
+    x64:
+      version: "2.7.9"
+      url: https://github.com/keepassxreboot/keepassxc/releases/download/2.7.9/KeePassXC-2.7.9-x86_64.dmg
+      format: dmg
+    arm64:
+      version: "2.7.9"
+      url: https://github.com/keepassxreboot/keepassxc/releases/download/2.7.9/KeePassXC-2.7.9-arm64.dmg
+      format: dmg
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: org.keepassxc.KeePassXC
+    arm64:
+      version: "latest"
+      format: flatpak
+      packageId: org.keepassxc.KeePassXC

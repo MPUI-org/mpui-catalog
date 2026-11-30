@@ -1,0 +1,18 @@
+# WinMerge — https://winmerge.org
+# GitHub releases; NSIS installer (silent /S). Windows only.
+schemaVersion: 1
+id: winmerge
+name: WinMerge
+vendor: WinMerge Project
+description: Free visual file and folder comparison and merging tool for Windows.
+homepage: https://winmerge.org
+license: GPL-2.0-or-later
+categories: [development, utilities]
+tags: [diff, compare, merge]
+platforms:
+  windows:
+    x64:
+      version: "2.16.46"
+      url: https://github.com/WinMerge/winmerge/releases/download/v2.16.46/WinMerge-2.16.46-x64-Setup.exe
+      format: exe
+      silentArgs: /S

@@ -1,0 +1,32 @@
+# GIMP — https://gimp.org
+# Package-manager installs: official Windows/macOS builds have no stable
+# rolling file URLs; Flathub ships the Linux build.
+schemaVersion: 1
+id: gimp
+name: GIMP
+vendor: GIMP Development Team
+description: Free and open-source image editor for photo retouching and composition.
+homepage: https://gimp.org
+license: GPL-3.0-or-later
+categories: [graphics, design]
+tags: [image, photo, editor]
+platforms:
+  windows:
+    x64:
+      version: "latest"
+      format: winget
+      packageId: GIMP.GIMP
+  macos:
+    universal:
+      version: "latest"
+      format: brew
+      packageId: gimp
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: org.gimp.GIMP
+    arm64:
+      version: "latest"
+      format: flatpak
+      packageId: org.gimp.GIMP

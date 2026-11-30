@@ -1,0 +1,38 @@
+# Thunderbird — https://www.thunderbird.net
+# Mozilla's rolling "latest" download endpoints (same pattern as Firefox).
+# Linux uses the Flathub package.
+schemaVersion: 1
+id: thunderbird
+name: Thunderbird
+vendor: Mozilla
+description: Free email, calendar and chat client from Mozilla.
+homepage: https://www.thunderbird.net
+license: MPL-2.0
+categories: [internet, productivity]
+tags: [email, calendar, mail]
+platforms:
+  windows:
+    x64:
+      version: "latest"
+      url: https://download.mozilla.org/?product=thunderbird-latest-ssl&os=win64&lang=en-US
+      format: exe
+      silentArgs: /S
+    arm64:
+      version: "latest"
+      url: https://download.mozilla.org/?product=thunderbird-latest-ssl&os=win64-aarch64&lang=en-US
+      format: exe
+      silentArgs: /S
+  macos:
+    universal:
+      version: "latest"
+      url: https://download.mozilla.org/?product=thunderbird-latest-ssl&os=osx&lang=en-US
+      format: dmg
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: org.mozilla.Thunderbird
+    arm64:
+      version: "latest"
+      format: flatpak
+      packageId: org.mozilla.Thunderbird

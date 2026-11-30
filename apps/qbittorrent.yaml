@@ -1,0 +1,32 @@
+# qBittorrent — https://www.qbittorrent.org
+# GitHub releases; NSIS installer (silent /S). macOS via Homebrew, Linux via Flathub.
+schemaVersion: 1
+id: qbittorrent
+name: qBittorrent
+vendor: qBittorrent Project
+description: Free and open-source BitTorrent client with no ads or toolbars.
+homepage: https://www.qbittorrent.org
+license: GPL-2.0-or-later
+categories: [internet, networking]
+tags: [bittorrent, downloads, p2p]
+platforms:
+  windows:
+    x64:
+      version: "5.0.3"
+      url: https://github.com/qbittorrent/qBittorrent/releases/download/release-5.0.3/qbittorrent_5.0.3_x64_setup.exe
+      format: exe
+      silentArgs: /S
+  macos:
+    universal:
+      version: "latest"
+      format: brew
+      packageId: qbittorrent
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: org.qbittorrent.qBittorrent
+    arm64:
+      version: "latest"
+      format: flatpak
+      packageId: org.qbittorrent.qBittorrent

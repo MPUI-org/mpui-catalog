@@ -1,0 +1,28 @@
+# Steam — https://store.steampowered.com
+# Official installer (rolling URL), NSIS silent /S. Linux uses Flathub.
+schemaVersion: 1
+id: steam
+name: Steam
+vendor: Valve Corporation
+description: Popular gaming platform for buying, downloading and playing PC games.
+homepage: https://store.steampowered.com
+license: Proprietary (freeware)
+categories: [gaming]
+tags: [games, store, valve]
+platforms:
+  windows:
+    x64:
+      version: "latest"
+      url: https://cdn.akamai.steamstatic.com/client/installer/SteamSetup.exe
+      format: exe
+      silentArgs: /S
+  macos:
+    universal:
+      version: "latest"
+      format: brew
+      packageId: steam
+  linux:
+    x64:
+      version: "latest"
+      format: flatpak
+      packageId: com.valvesoftware.Steam

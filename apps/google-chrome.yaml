@@ -1,0 +1,28 @@
+# Google Chrome — https://www.google.com/chrome
+# Official standalone installer (rolling "latest" endpoint), silent: /silent /install.
+schemaVersion: 1
+id: google-chrome
+name: Google Chrome
+vendor: Google
+description: Fast, widely supported web browser built on the open-source Chromium project.
+homepage: https://www.google.com/chrome
+license: Proprietary (freeware)
+categories: [internet, browsers]
+tags: [browser, chromium]
+platforms:
+  windows:
+    x64:
+      version: "latest"
+      url: https://dl.google.com/chrome/install/standalonesetup64.exe
+      format: exe
+      silentArgs: /silent /install
+    arm64:
+      version: "latest"
+      url: https://dl.google.com/chrome/install/standalonesetuparm64.exe
+      format: exe
+      silentArgs: /silent /install
+  macos:
+    universal:
+      version: "latest"
+      url: https://dl.google.com/chrome/install/googlechrome.dmg
+      format: dmg
