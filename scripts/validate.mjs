@@ -56,7 +56,7 @@ function validateArtifact(where, artifact) {
     warn(where, "no sha256 checksum (strongly recommended)");
   }
   if (format === "exe" && !artifact.silentArgs) {
-    warn(where, "exe without silentArgs cannot be installed silently");
+    err(where, "exe without silentArgs cannot be installed silently (required)");
   }
 }
 

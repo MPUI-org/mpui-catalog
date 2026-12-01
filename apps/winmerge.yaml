@@ -15,4 +15,5 @@ platforms:
       version: "2.16.46"
       url: https://github.com/WinMerge/winmerge/releases/download/v2.16.46/WinMerge-2.16.46-x64-Setup.exe
       format: exe
-      silentArgs: /S
+      # Inno Setup silent switches
+      silentArgs: /SP- /VERYSILENT /SUPPRESSMSGBOXES /NORESTART

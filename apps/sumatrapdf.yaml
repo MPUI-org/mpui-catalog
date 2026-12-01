@@ -15,4 +15,5 @@ platforms:
       version: "3.5.2"
       url: https://www.sumatrapdfreader.org/dl/rel/3.5.2/SumatraPDF-3.5.2-install.exe
       format: exe
-      silentArgs: /S
+      # SumatraPDF's own installer switches (see sumatrapdfreader.org/docs/Installer-cmd-line-arguments)
+      silentArgs: -install -silent
