@@ -113,6 +113,17 @@
       "manifest": "apps/keepassxc.yaml"
     },
     {
+      "id": "klakk",
+      "name": "Klakk",
+      "vendor": "Klakk",
+      "description": "Keyboard sounds as you type. Three-day trial, then a one-time purchase per platform.",
+      "categories": ["utilities", "audio"],
+      "tags": ["keyboard", "typing", "sound"],
+      "platforms": ["windows", "macos"],
+      "versions": { "windows": "1.4.4", "macos": "1.4.4" },
+      "manifest": "apps/klakk.yaml"
+    },
+    {
       "id": "krita",
       "name": "Krita",
       "vendor": "KDE",
