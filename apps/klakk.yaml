@@ -1,0 +1,34 @@
+schemaVersion: 1
+id: klakk
+name: Klakk
+vendor: Klakk
+description: Keyboard sounds as you type. Three-day trial, then a one-time purchase per platform.
+homepage: https://tryklakk.com/en/download/
+license: Proprietary (three-day trial)
+categories: [utilities, audio]
+tags: [keyboard, typing, sound]
+platforms:
+  # Windows 10/11. One unsigned, per-user Inno Setup installer for both architectures.
+  windows:
+    x64:
+      version: "1.4.4"
+      url: https://downloads.tryklakk.com/Klakk-1.4.4-Windows-Setup.exe
+      sha256: 65413b1048ff189186cfc683ed00feb6bc7e39f711930bb24e5a0a1eff54e406
+      sizeBytes: 116945602
+      format: exe
+      silentArgs: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-
+    arm64:
+      version: "1.4.4"
+      url: https://downloads.tryklakk.com/Klakk-1.4.4-Windows-Setup.exe
+      sha256: 65413b1048ff189186cfc683ed00feb6bc7e39f711930bb24e5a0a1eff54e406
+      sizeBytes: 116945602
+      format: exe
+      silentArgs: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-
+  # macOS 14 or later, build 26.
+  macos:
+    universal:
+      version: "1.4.4"
+      url: https://downloads.tryklakk.com/Klakk-1.4.4-26.dmg
+      sha256: 8dc69ccda0687967c93f9ed05ea4fe39db3b4f303308598cdecf9ea0da5d6729
+      sizeBytes: 38885808
+      format: dmg
